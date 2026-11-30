@@ -100,8 +100,8 @@ Zufallsexperimente:
       Module?
 
 30.11 Listen, Sortieren, Files
-07.12 Dicts, Mengen
-14.12 Dicts, Frequence Dicts
+07.12 Input, While, Listen, Sortieren, Listcomprehension, zip, enumerate, Mengen
+14.12 Dicts, Frequence Dicts, Files
 
 04.01 Rep. viele Aufgaben besprechen
 11.01 Pruefung (vor Ort)
@@ -115,7 +115,7 @@ Zufallsexperimente:
 15.03 Projektpraesentation
 22.03
 ---------------------------------------
-Vorstellung 15h +
+Vorstellung 15 +
 Slides plus Dockerinstallation + Container 30'
 
 Pause 10'
@@ -171,7 +171,7 @@ tippe 'Test'
 
 tippe 
 
-(Variabel) namen (zeichenkette ohen anfuehrungszeichen?)
+(Variabel) namen (zeichenkette oben anfuehrungszeichen?)
 
 x  # NameError, undefinierte Varible,
 x = 2 
