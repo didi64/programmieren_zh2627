@@ -1,21 +1,68 @@
+5:Aufgaben_L04_A.ipynb Aufgaben_L05.ipynb Aufgaben_L05_A.ipynb Cheatsheet.ipynb Ratespiel.ipynb Recap_Funktionen.ipynb TikTakToe.ipynb TikTakToe_A.ipynb
+6:Aufgaben_L06.ipynb Aufgaben_L06_A.ipynb BubbleSort.ipynb Cheatsheet.ipynb Listen.ipynb Methoden.ipynb Objekte.ipynb
+7:Input.ipynb While_Loops.ipynb While_Loops_A.ipynb
+
+
 Pausen!
 test option: request control
+cat -A .src/contents.cfg
 
-While, Input to L07
 
-Starte mit einigen AufgabenL04, L05
+(While, Input to L07)
+
+Starte mit einigen Aufgaben L04, L05
 Erstellen nur Modul modules/string_helpers.py
 
-Betrachten das als Uebung einfache Programmierprobleme zu loesen
+Betrachten das als Uebung einfache Programmierprobleme zu loesen.
 Sehen heute, dass Python bereits Methoden zur Verfuegung stellt,
-welche dies Probleme bequem loesen!
+welche diese Probleme bequem loesen!
 
+---
+A5.6
+
+import random
+
+random.randint(1, 9)
+
+pin = ''
+for _ in range(4):
+    digit = str(random.randint(1, 9))
+    pin = pin + digit
+pin
+
+def get_random_pin():
+    '''lieferr einen zufälligen 4-stelligen Pin (z.B. '3867')'''
+    pin = ''
+    for _ in range(4):
+        digit = str(random.randint(1, 9))
+        pin = pin + digit
+
+    return pin
+
+numbers = ()
+for _ in range(n):
+    number = random.randint(lower, upper)
+    numbers = numbers + (number,)
+numbers
+
+def get_random_numbers(n, lower=1, upper=9):
+    '''liefert ein Tuple mit n Zufallszahlen 
+       im Bereich (lower, ..., upper).
+    '''
+    numbers = ()
+    for _ in range(n):
+        number = random.randint(lower, upper)
+        numbers = numbers + (number,)
+
+    return numbers
+------
+selber module: string_helpers.py
 
 A04: lstrip, rstrip and strip
 Finde erstes Vorkommen eines non-space.
 Greife Rest des Strings heraus.
 
-Das selbevon hinten
+Das selbe von hinten
 
 
 SPACE = ' '
@@ -53,8 +100,6 @@ for j in range(1, n+1):
         break
 
 word[:n-j+1]
-
-
 
 def rstrip(word):
     SPACE = ' '
@@ -136,7 +181,6 @@ def split(s, sep=','):
     occurrences = get_occurrences(s, sep) + (len(s),)
     items = ()
    
-
     start = 0
     for i in occurrences:
         item = s[start:i]
@@ -151,7 +195,8 @@ def split(s, sep=','):
 kopiere nach string_helpers.py
 AENDERE S.foo() zu foo() in string_helpers.py!!
 -----------
-
+Pause
+-----
 Neues Thema: Objekte und ihre Methoden.
 
 Objekte schon gesehen jeder  Integer, String, Tuple,... ist auch ein Objekt.
@@ -211,8 +256,6 @@ zs
 
 xs is zs 
 
-
-
 - > Listen:
 
 -----
@@ -259,6 +302,7 @@ numbers = [4, 2, 6, 7]
 swap(numbers, 1, 2)
 numbers
 
+pause---
 
 -> Objekte, plus Python Tutor!
 
@@ -266,19 +310,8 @@ Groesseres Beispiel zu Listen
 
 Bubble Sort:
 -----------
-def swap(items, i, j):
-    item = items[i]
-    items[i] = items[j]
-    items[j] = item
-
 def bubble_up_0(items):
     n = len(items)
-    for i in range(n-1):
-        if items[i] > items[i+1]:
-            swap(items, i, i+1)
-
-def bubble_up(items, k=0):
-    n = len(items) - k
     for i in range(n-1):
         if items[i] > items[i+1]:
             swap(items, i, i+1)
@@ -288,10 +321,21 @@ def bubble_sort_0(items):
     for i in range(n):
         bubble_up(items)
 
+----
+def bubble_up(items, k=0):
+    n = len(items) - k
+    for i in range(n-1):
+        if items[i] > items[i+1]:
+            swap(items, i, i+1)
+
+
+
 def bubble_sort(items):
     n = len(items) - 1
     for i in range(n):
         bubble_up(items, k=i)
+
+
 
 def recursive_bubble_sort(items, k=0):
     print(f'{'    '*k}depth={k}, sorting {items[:len(items)-k]}')
@@ -301,7 +345,8 @@ def recursive_bubble_sort(items, k=0):
     bubble_up(items, k)
     recursive_bubble_sort(items, k=k+1)
 ----------
-
+pause
+------
 Input
 name = input('dein Name')
 name
