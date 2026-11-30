@@ -166,11 +166,15 @@ Objekte schon gesehen jeder  Integer, String, Tuple,... ist auch ein Objekt.
 Und diese Objekt hat sogl. Methoden!
 
 s= 'abCD'
+str. shift-tab
+str.capitalize(s)
+
 s. type tab, waehle s.upper und zeige Hilfe an!
 
-s.lower()
+s.capitalize()  # Methode
+s.lower().capitalize()
 
-s.
+
 weise hin auf
 upper, lower, index, find, replace, strip und ljust
 
@@ -182,10 +186,11 @@ s = '  abCDa  '
 s.upper()
 s.lower()
 s.index('b')
-s.index('x')
+s.index('x')  # Error
 s.find('b')
 s.find('x')
 s.replace('a', 'x')
+
 t = s.strip()
 t
 
@@ -196,9 +201,11 @@ len(t_10)
 print(t_10+t_10)
 
 -----
+20'
+-----
 Listen: erster mutable/veraenderbarer Typ!
 
-xs = [1, 2, 3]
+xs = [1, 2, 3, 'abc', ('xxx', 'b')]
 ys = xs
 
 ys
@@ -220,7 +227,7 @@ zs
 xs is zs 
 
 - > Listen:
-
+    schreibe swap: speichere einen Wert in temp. Var
 -----
 Listen:
 
@@ -336,6 +343,37 @@ while True:
 ---------
 
 
+======L06
+s = 'Anna,Bob,Carl'
+names = s.split(',')
+
+', '.join(s.split(','))
+
+
+def get_header():
+    items = []
+    for i in range(1, 10):
+        items.append(f'{i}-Mal')
+
+    return ' '.join(items)
+
+def get_multiples(n):
+    numbers = []
+    for i in range(1, 10):
+        numbers.append(str(i*n).ljust(6))
+
+    return ''.join(numbers)
+
+# print table
+header = get_header()
+print(header)
+print('-'*len(header))
+
+for i in range(2, 10):
+    line = get_multiples(i)
+    print(line)
+
+=======================
 
 
 
