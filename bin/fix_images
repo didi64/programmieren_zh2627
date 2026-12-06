@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+
+set -euo pipefail
+
+rm "$JLAB_DIR/images"
+cp -r "$JLAB_DIR/.src/images" "$JLAB_DIR/images"
