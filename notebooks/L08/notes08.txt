@@ -4,3 +4,8 @@ Files
 
 
 Mengen
+
+Dicts
+# Typische Verwendung der Dict-Methode get(key, default=None)
+key = 'cat'
+d.get(key, key)  # Gib d[key] zurueck falls key in d, sonst key
