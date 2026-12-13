@@ -123,7 +123,7 @@ class InputCollector:
                           description='Alle',
                           )
         self._anys = Text(value='',
-                          placeholder='dict list import\\smath',
+                          placeholder='dict list import\\ math',
                           continuous_update=False,
                           description='Opt.',
                           )
