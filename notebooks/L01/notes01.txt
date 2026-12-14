@@ -1,3 +1,7 @@
+notebook to .pdf:
+$ jupyter nbconvert --to webpdf --allow-chromium-download notebook.ipynb   
+
+
 PATH="${JLAB_DIR}/.src/bin:${PATH}"
 
 - review slides and put on teams
